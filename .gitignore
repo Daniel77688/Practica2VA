@@ -1,0 +1,18 @@
+# Dataset folders
+test_ocr/
+test_ocr_panels/
+train_ocr/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Results
+*.png
+*.jpg
+*.jpeg
+
+# IDEs
+.vscode/
+.idea/
